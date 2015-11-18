@@ -2,6 +2,8 @@
 
 * Passing all [Lua 5.1 official tests](http://www.inf.puc-rio.br/~roberto/lua/lua5.1-tests.tar.gz) which pass on LuaJIT for ppc32.
 
+* The JIT mode is not available yet, since it depends on ```LJ_GC64``` and it is not ready. (More details here: https://www.freelists.org/post/luajit/LuaJIT-PPC64le-Initial-Support,1)
+
 * Lua software that has been tested on ppc64:
    * [luarocks] (https://github.com/keplerproject/luarocks/wiki) - Allows you to install Lua modules as packages called "rocks", which contain version and dependency information. Much like npm or pip.
    * [torch7] (http://torch.ch/) - Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.
